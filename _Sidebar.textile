@@ -1,4 +1,4 @@
-* [Editing existing docs](#making-a-change-to-existing-documentation)
+* ["Editing existing docs":https://github.com/NuGet/NuGetDocs/wiki/Contributing-to-NuGet-Documentation#making-a-change-to-existing-documentation](#making-a-change-to-existing-documentation)
 * [Adding a doc](#adding-a-new-document)
 * [Doc conventions](#documentation-conventions)
 * [Sample Markdown](#sample-markdown)
