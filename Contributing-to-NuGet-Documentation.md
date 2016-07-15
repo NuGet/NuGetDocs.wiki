@@ -1,4 +1,4 @@
-These docs are written in Markdown. For an introduction to Markdown, see [our sample markdown](#Sample-Markdown). For documentation conventions, see [our documentation conventions](#documentation-conventions).
+These docs are written in Markdown. For an introduction to Markdown, see [our sample markdown](#sample-markdown). For documentation conventions, see [our documentation conventions](#documentation-conventions).
 
 ## Making a change to existing documentation
 The basic workflow for contributing to NuGet Docs is simple.
