@@ -1,5 +1,4 @@
-
-***
-
-***
-## Style Guides<pre><code><pre><code></code></pre></code></pre>
+* [Editing existing docs](#making-a-change-to-existing-documentation)
+* [Adding a doc](#adding-a-new-document)
+* [Doc conventions](#documentation-conventions)
+* [Sample Markdown](#sample-markdown)
